@@ -1,5 +1,5 @@
 #define MyAppName               "Ditto"
-#define MyAppVersion            GetFileVersion("..\Release\Ditto.exe")
+#define MyAppVersion            GetVersionNumbersString("..\Release\Ditto.exe")
 #define MyAppVerName            MyAppName + " " + MyAppVersion
 #define MyAppPublisher          "Scott Brogden"
 #define MyAppSupportURL         "ditto-cp.sourceforge.net"
